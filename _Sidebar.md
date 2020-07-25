@@ -3,7 +3,6 @@
 
 **Main scripts**
 * [Catalog](https://github.com/iotprojectMPEG/mainproject/wiki/Catalog)
-
 * [ThingSpeak adaptor](https://github.com/iotprojectMPEG/mainproject/wiki/ThingSpeak-Adaptor)
 
 **Sensors**
