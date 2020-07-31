@@ -15,4 +15,4 @@
 * [Time strategy](https://github.com/iotprojectMPEG/mainproject/wiki/Time-Strategy)
 
 **User interface**
-* Coming soon...
+* [Freeboard](https://github.com/iotprojectMPEG/mainproject/wiki/Freeboard)
