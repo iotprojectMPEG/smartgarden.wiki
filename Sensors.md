@@ -1,5 +1,5 @@
 ### General info
-A sensor script relies on a **conf.json** files which contains its **devID**, **catalog IP** and **catalog port**. It also uses some general functions stored in **updater.py**.
+A sensor script relies on a **conf.json** files which contains its **devID**, **catalog IP** and **catalog port**. It also uses some general functions stored in **sensor_functions.py**.
 
 ### Execution
 When launched, a sensor should:
