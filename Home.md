@@ -7,19 +7,20 @@ A project from a group of students of Politecnico di Torino.
 
 ## Pages
 ### Main scripts
-* [Catalog](https://github.com/iotprojectMPEG/mainproject/wiki/Catalog)
-* [ThingSpeak adaptor](https://github.com/iotprojectMPEG/mainproject/wiki/ThingSpeak-Adaptor)
+* [Catalog](https://github.com/iotprojectMPEG/smartgarden/wiki/Catalog)
+* [ThingSpeak adaptor](https://github.com/iotprojectMPEG/smartgarden/wiki/ThingSpeak-Adaptor)
 
 ### Sensors
-* [Generic sensors](https://github.com/iotprojectMPEG/mainproject/wiki/Sensors)
-* [Irrigator](https://github.com/iotprojectMPEG/mainproject/wiki/Irrigator)
+* [Generic sensors](https://github.com/iotprojectMPEG/smartgarden/wiki/Sensors)
+* [Irrigator](https://github.com/iotprojectMPEG/smartgarden/wiki/Irrigator)
 
 ### Control strategies
-* [Generic control strategy](https://github.com/iotprojectMPEG/mainproject/wiki/Control-Strategies)
-* [Irrigation strategy](https://github.com/iotprojectMPEG/mainproject/wiki/Irrigation-Strategy)
-* [Time strategy](https://github.com/iotprojectMPEG/mainproject/wiki/Time-Strategy)
+* [Generic control strategy](https://github.com/iotprojectMPEG/smartgarden/wiki/Control-Strategies)
+* [Irrigation strategy](https://github.com/iotprojectMPEG/smartgarden/wiki/Irrigation-Strategy)
+* [Time strategy](https://github.com/iotprojectMPEG/smartgarden/wiki/Time-Strategy)
 
 ### User interface
-* [Freeboard](https://github.com/iotprojectMPEG/mainproject/wiki/Freeboard)
+* [Freeboard](https://github.com/iotprojectMPEG/smartgarden/wiki/Freeboard)
+* [Telegram Bot](https://github.com/iotprojectMPEG/smartgarden/wiki/Telegram-Bot)
 
 
