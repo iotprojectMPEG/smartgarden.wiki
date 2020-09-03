@@ -17,3 +17,4 @@
 **User interface**
 * [Freeboard](https://github.com/iotprojectMPEG/smartgarden/wiki/Freeboard)
 * [Telegram Bot](https://github.com/iotprojectMPEG/smartgarden/wiki/Telegram-Bot)
+* [Qt Interface](https://github.com/iotprojectMPEG/smartgarden/wiki/Qt-Interface)
